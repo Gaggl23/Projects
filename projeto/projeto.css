@@ -1,0 +1,17 @@
+#canvas{
+    background-color: rgb(111, 179, 111);
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100px;
+    margin-top: 150px;
+    
+    background-image: url('mountain-road-landscape-illustration-nature-highway-through-trees-and-meadow-cartoon-background-vector.jpg');
+    background-attachment: fixed;
+    background-size: cover;
+
+}
+
